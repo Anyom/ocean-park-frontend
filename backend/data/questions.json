@@ -1,0 +1,664 @@
+{
+  "questions": [
+    {
+      "id": "Q1",
+      "text": "What is 7 + 5?",
+      "options": {
+        "A": "12",
+        "B": "11",
+        "C": "13",
+        "D": "10"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Q2",
+      "text": "What is 9 + 3?",
+      "options": {
+        "A": "12",
+        "B": "11",
+        "C": "13",
+        "D": "10"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Q3",
+      "text": "What is 12 + 4?",
+      "options": {
+        "A": "16",
+        "B": "15",
+        "C": "17",
+        "D": "14"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Q4",
+      "text": "What is 6 + 8?",
+      "options": {
+        "A": "14",
+        "B": "13",
+        "C": "15",
+        "D": "12"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Q5",
+      "text": "What is 14 + 2?",
+      "options": {
+        "A": "16",
+        "B": "15",
+        "C": "17",
+        "D": "14"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Q6",
+      "text": "What is 15 + 5?",
+      "options": {
+        "A": "20",
+        "B": "19",
+        "C": "21",
+        "D": "18"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Q7",
+      "text": "What is 20 + 3?",
+      "options": {
+        "A": "23",
+        "B": "22",
+        "C": "24",
+        "D": "21"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Q8",
+      "text": "What is 18 + 2?",
+      "options": {
+        "A": "20",
+        "B": "19",
+        "C": "21",
+        "D": "18"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Q9",
+      "text": "What is 25 + 5?",
+      "options": {
+        "A": "30",
+        "B": "29",
+        "C": "31",
+        "D": "28"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Q10",
+      "text": "What is 30 + 6?",
+      "options": {
+        "A": "36",
+        "B": "35",
+        "C": "37",
+        "D": "34"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Q11",
+      "text": "What is 9 - 2?",
+      "options": {
+        "A": "7",
+        "B": "8",
+        "C": "6",
+        "D": "5"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Q12",
+      "text": "What is 16 - 4?",
+      "options": {
+        "A": "12",
+        "B": "13",
+        "C": "11",
+        "D": "10"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Q13",
+      "text": "What is 21 - 7?",
+      "options": {
+        "A": "14",
+        "B": "15",
+        "C": "13",
+        "D": "12"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Q14",
+      "text": "What is 18 - 6?",
+      "options": {
+        "A": "12",
+        "B": "13",
+        "C": "11",
+        "D": "10"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Q15",
+      "text": "What is 20 - 5?",
+      "options": {
+        "A": "15",
+        "B": "16",
+        "C": "14",
+        "D": "13"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Q16",
+      "text": "Choose the correct past tense of 'go'.",
+      "options": {
+        "A": "goed",
+        "B": "went",
+        "C": "goes",
+        "D": "going"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q17",
+      "text": "Which word is a noun?",
+      "options": {
+        "A": "quickly",
+        "B": "happy",
+        "C": "school",
+        "D": "run"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q18",
+      "text": "Choose the correct plural of 'child'.",
+      "options": {
+        "A": "childs",
+        "B": "childes",
+        "C": "children",
+        "D": "childrens"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q19",
+      "text": "Pick the correct article: ___ apple.",
+      "options": {
+        "A": "a",
+        "B": "an",
+        "C": "the",
+        "D": "no article"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q20",
+      "text": "Which word is a verb?",
+      "options": {
+        "A": "sleep",
+        "B": "blue",
+        "C": "soft",
+        "D": "tall"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Q21",
+      "text": "Which organ pumps blood in the human body?",
+      "options": {
+        "A": "Lungs",
+        "B": "Stomach",
+        "C": "Heart",
+        "D": "Brain"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q22",
+      "text": "Plants make their food using sunlight. This process is called ______.",
+      "options": {
+        "A": "digestion",
+        "B": "photosynthesis",
+        "C": "evaporation",
+        "D": "breathing"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q23",
+      "text": "Water turns into ice when it is ______.",
+      "options": {
+        "A": "heated",
+        "B": "cooled",
+        "C": "shaken",
+        "D": "mixed"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q24",
+      "text": "Which planet is known as the Red Planet?",
+      "options": {
+        "A": "Earth",
+        "B": "Jupiter",
+        "C": "Mars",
+        "D": "Venus"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q25",
+      "text": "The capital of Nigeria is ______.",
+      "options": {
+        "A": "Lagos",
+        "B": "Abuja",
+        "C": "Kano",
+        "D": "Port Harcourt"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q26",
+      "text": "A place where books are kept is called a ______.",
+      "options": {
+        "A": "market",
+        "B": "library",
+        "C": "hospital",
+        "D": "bank"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q27",
+      "text": "A baby frog is called a ______.",
+      "options": {
+        "A": "cub",
+        "B": "chick",
+        "C": "tadpole",
+        "D": "calf"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q28",
+      "text": "If you have 3 pencils and buy 4 more, how many pencils do you have?",
+      "options": {
+        "A": "6",
+        "B": "7",
+        "C": "8",
+        "D": "9"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q29",
+      "text": "What is half of 10?",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q30",
+      "text": "Which number is even?",
+      "options": {
+        "A": "7",
+        "B": "11",
+        "C": "15",
+        "D": "12"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "Q31",
+      "text": "How many days are in a week?",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q32",
+      "text": "Which is the largest?",
+      "options": {
+        "A": "12",
+        "B": "21",
+        "C": "9",
+        "D": "18"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q33",
+      "text": "What do bees make?",
+      "options": {
+        "A": "milk",
+        "B": "honey",
+        "C": "bread",
+        "D": "juice"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q34",
+      "text": "Which animal is known as the king of the jungle?",
+      "options": {
+        "A": "Elephant",
+        "B": "Lion",
+        "C": "Giraffe",
+        "D": "Zebra"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q35",
+      "text": "Which shape has 4 equal sides?",
+      "options": {
+        "A": "Triangle",
+        "B": "Rectangle",
+        "C": "Square",
+        "D": "Circle"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q36",
+      "text": "Which month comes after June?",
+      "options": {
+        "A": "April",
+        "B": "May",
+        "C": "July",
+        "D": "August"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q37",
+      "text": "How many minutes are in one hour?",
+      "options": {
+        "A": "30",
+        "B": "45",
+        "C": "60",
+        "D": "90"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q38",
+      "text": "Which direction does the sun rise from?",
+      "options": {
+        "A": "North",
+        "B": "South",
+        "C": "East",
+        "D": "West"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q39",
+      "text": "Which one is a source of clean drinking water?",
+      "options": {
+        "A": "Sea water",
+        "B": "River (treated)",
+        "C": "Dirty pond",
+        "D": "None"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q40",
+      "text": "Which sense organ is used for seeing?",
+      "options": {
+        "A": "Ear",
+        "B": "Eye",
+        "C": "Nose",
+        "D": "Tongue"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q41",
+      "text": "An animal that eats only plants is called a ______.",
+      "options": {
+        "A": "herbivore",
+        "B": "carnivore",
+        "C": "omnivore",
+        "D": "insect"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Q42",
+      "text": "The color you get when you mix red and blue is ______.",
+      "options": {
+        "A": "green",
+        "B": "purple",
+        "C": "orange",
+        "D": "pink"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q43",
+      "text": "How many letters are in the English alphabet?",
+      "options": {
+        "A": "24",
+        "B": "25",
+        "C": "26",
+        "D": "27"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q44",
+      "text": "What is the opposite of 'hot'?",
+      "options": {
+        "A": "cold",
+        "B": "warm",
+        "C": "cool",
+        "D": "heat"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Q45",
+      "text": "Which device is used for calculating?",
+      "options": {
+        "A": "Ruler",
+        "B": "Eraser",
+        "C": "Calculator",
+        "D": "Bag"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q46",
+      "text": "Which gas do we breathe in to stay alive?",
+      "options": {
+        "A": "Carbon dioxide",
+        "B": "Oxygen",
+        "C": "Hydrogen",
+        "D": "Nitrogen"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q47",
+      "text": "Which part of a plant is usually under the ground?",
+      "options": {
+        "A": "Leaves",
+        "B": "Flower",
+        "C": "Root",
+        "D": "Stem"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q48",
+      "text": "What do we call a baby cat?",
+      "options": {
+        "A": "Puppy",
+        "B": "Kitten",
+        "C": "Calf",
+        "D": "Foal"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q49",
+      "text": "Which day is after Monday?",
+      "options": {
+        "A": "Sunday",
+        "B": "Tuesday",
+        "C": "Wednesday",
+        "D": "Friday"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q50",
+      "text": "The instrument used to tell time is a ______.",
+      "options": {
+        "A": "clock",
+        "B": "spoon",
+        "C": "ball",
+        "D": "book"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Q51",
+      "text": "A shape with 3 sides is a ______.",
+      "options": {
+        "A": "circle",
+        "B": "square",
+        "C": "triangle",
+        "D": "rectangle"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q52",
+      "text": "Which one is a primary color?",
+      "options": {
+        "A": "Green",
+        "B": "Purple",
+        "C": "Yellow",
+        "D": "Orange"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q53",
+      "text": "Which of these is a fruit?",
+      "options": {
+        "A": "Carrot",
+        "B": "Potato",
+        "C": "Apple",
+        "D": "Spinach"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q54",
+      "text": "What do we wear on our feet?",
+      "options": {
+        "A": "Gloves",
+        "B": "Shoes",
+        "C": "Hat",
+        "D": "Scarf"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q55",
+      "text": "What do we use to write on a blackboard?",
+      "options": {
+        "A": "Chalk",
+        "B": "Paint",
+        "C": "Crayon",
+        "D": "Marker"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Q56",
+      "text": "Which animal gives us wool?",
+      "options": {
+        "A": "Cow",
+        "B": "Sheep",
+        "C": "Goat",
+        "D": "Hen"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q57",
+      "text": "What is the color of the sky on a clear day?",
+      "options": {
+        "A": "Blue",
+        "B": "Green",
+        "C": "Yellow",
+        "D": "Red"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Q58",
+      "text": "How many sides does a rectangle have?",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q59",
+      "text": "What do we use to cut paper?",
+      "options": {
+        "A": "Comb",
+        "B": "Scissors",
+        "C": "Knife",
+        "D": "Fork"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q60",
+      "text": "What do plants need to grow? (Choose the best option)",
+      "options": {
+        "A": "Stones",
+        "B": "Sunlight, water, air",
+        "C": "Salt only",
+        "D": "Oil"
+      },
+      "answer": "B"
+    }
+  ]
+}

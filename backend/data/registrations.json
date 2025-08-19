@@ -1,0 +1,54 @@
+{
+  "regs": [
+    {
+      "reg": "OP-648519",
+      "used": true,
+      "createdAt": "2025-08-19T14:29:39.132Z"
+    },
+    {
+      "reg": "OP-813333",
+      "used": true,
+      "createdAt": "2025-08-19T14:29:39.133Z"
+    },
+    {
+      "reg": "OP-496957",
+      "used": false,
+      "createdAt": "2025-08-19T14:29:39.133Z"
+    },
+    {
+      "reg": "OP-384720",
+      "used": false,
+      "createdAt": "2025-08-19T14:29:39.133Z"
+    },
+    {
+      "reg": "OP-147552",
+      "used": false,
+      "createdAt": "2025-08-19T14:29:39.133Z"
+    },
+    {
+      "reg": "OP-341917",
+      "used": false,
+      "createdAt": "2025-08-19T14:29:39.133Z"
+    },
+    {
+      "reg": "OP-133520",
+      "used": false,
+      "createdAt": "2025-08-19T14:29:39.133Z"
+    },
+    {
+      "reg": "OP-136693",
+      "used": false,
+      "createdAt": "2025-08-19T14:29:39.133Z"
+    },
+    {
+      "reg": "OP-236457",
+      "used": false,
+      "createdAt": "2025-08-19T14:29:39.133Z"
+    },
+    {
+      "reg": "OP-497119",
+      "used": false,
+      "createdAt": "2025-08-19T14:29:39.133Z"
+    }
+  ]
+}
