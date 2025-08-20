@@ -12,7 +12,7 @@
     },
     {
       "reg": "OP-496957",
-      "used": false,
+      "used": true,
       "createdAt": "2025-08-19T14:29:39.133Z"
     },
     {
@@ -49,6 +49,56 @@
       "reg": "OP-497119",
       "used": false,
       "createdAt": "2025-08-19T14:29:39.133Z"
+    },
+    {
+      "reg": "OP-261994",
+      "used": false,
+      "createdAt": "2025-08-19T15:41:42.872Z"
+    },
+    {
+      "reg": "OP-036337",
+      "used": false,
+      "createdAt": "2025-08-19T15:41:42.872Z"
+    },
+    {
+      "reg": "OP-114048",
+      "used": false,
+      "createdAt": "2025-08-19T15:41:42.872Z"
+    },
+    {
+      "reg": "OP-208620",
+      "used": false,
+      "createdAt": "2025-08-19T15:41:42.872Z"
+    },
+    {
+      "reg": "OP-693293",
+      "used": false,
+      "createdAt": "2025-08-19T15:41:42.872Z"
+    },
+    {
+      "reg": "OP-688823",
+      "used": false,
+      "createdAt": "2025-08-19T15:41:42.872Z"
+    },
+    {
+      "reg": "OP-923035",
+      "used": false,
+      "createdAt": "2025-08-19T15:41:42.872Z"
+    },
+    {
+      "reg": "OP-514581",
+      "used": false,
+      "createdAt": "2025-08-19T15:41:42.872Z"
+    },
+    {
+      "reg": "OP-866175",
+      "used": false,
+      "createdAt": "2025-08-19T15:41:42.872Z"
+    },
+    {
+      "reg": "OP-095624",
+      "used": false,
+      "createdAt": "2025-08-19T15:41:42.872Z"
     }
   ]
 }
